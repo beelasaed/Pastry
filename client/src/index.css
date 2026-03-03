@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+@theme {
+    --font-cursive: "Great Vibes", cursive;
+    --color-primary: #431407;
+    --color-secondary: #fff7ed;
+    --color-accent: #92400e;
+    --color-brand: #7c2d12;
+}
+
+body {
+    background-color: var(--color-secondary);
+    @apply text-stone-900;
+    font-family: 'Inter', sans-serif;
+}
+
+.premium-card {
+    @apply bg-white rounded-2xl shadow-sm border border-stone-100 overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1;
+}
+
+.btn-primary {
+    @apply bg-orange-950 text-white px-6 py-3 rounded-full font-medium transition-all hover:bg-orange-900 active:scale-95;
+}
